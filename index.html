@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="img/favicon.png">
+    <link rel="shortcut icon" href="img/favicon.png">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="javascript/script.js"></script>
+    <title>Public Laboratory</title>
+</head>
+
+<body>
+    <!-- header  -->
+    <header>
+        <div class="logo">
+            <img src="img/logo.jpg" alt="Logo">
+            <span>Public Laboratory</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="/index.html">Home</a></li>
+                <li><a href="/about.html">About Us</a></li>
+                <li><a href="#" id="callback-link">Request a Callback</a></li>
+                <li><a href="/nearby-labs.html">Nearby Labs</a></li>
+                <li><a href="/auth.html">Login/Signup</a></li>
+                <li><a href="/auth.html" class="lab-auth-btn">Lab Login | Register Your Lab</a></li>
+
+            </ul>
+        </nav>
+    </header>
+
+    <!-- hero section  -->
+    <section class="hero">
+
+        <div class="hero-text">
+            <h1>Welcome to Public Laboratory</h1>
+            <p>Your trusted partner in scientific research and innovation.</p>
+            <a href="/services.html" class="btn">Explore Our Services</a>
+        </div>
+
+        <div class="hero-img">
+            <img src="img/publicLab.jpg" alt="Lab Image">
+        </div>
+
+    </section>
+
+    <!-- services section   -->
+    <section class="services">
+        <h2>Our Services</h2>
+
+        <div class="service-box">
+            <h3>Blood Test</h3>
+            <p>Accurate blood analysis</p>
+        </div>
+
+        <div class="service-box">
+            <h3>Urine Test</h3>
+            <p>Quick and reliable reports</p>
+        </div>
+
+        <div class="service-box">
+            <h3>X-Ray</h3>
+            <p>Modern imaging technology</p>
+        </div>
+    </section>
+
+    <!-- patients section  -->
+    <section class="patients">
+
+        <div class="patients-img">
+            <h2>Our Trusted Patients</h2>
+            <img src="img/patient1.jpg" alt="">
+            <img src="img/patient2.jpg" alt="">
+            <img src="img/patient3.jpg" alt="">
+            <img src="img/patient4.jpg" alt="">
+            <img src="img/patient5.jpg" alt="">
+            <img src="img/patient6.jpg" alt="">
+        </div>
+    </section>
+
+    <!-- location section  -->
+    <!-- we have 2 different location and have two different tester and i want to show bot location with tester details and photos and locaton in gmap through i frame-->
+    <section class="location">
+        <h2>Our Locations</h2>
+        <div class="location-details">
+            <div class="location-item">
+                <h3>Location 1: Sri Karanpur</h3>
+                <p>Public Lab , Front Of Government Hospital,Sri Karanpur,Rajasthan,India</p>
+                <p>Contact: 9414653010</p>
+                <img src="img/tester1.jpg" alt="Tester">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3460.7693804965884!2d73.4529629753367!3d29.84207787502617!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x393d7ff852acf739%3A0xd2467aa28d7e2b65!2sPublic%20laboratory!5e0!3m2!1sen!2sin!4v1774455123969!5m2!1sen!2sin"
+                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+            </div>
+            <div class="location-item">
+                <h3>Location 2: Sri Karanpur</h3>
+                <p>Public Lab , Front of police Station,Sri Karanpur,Rajasthan,India </p>
+                <p>Contact: 9414500738</p>
+                <img src="img/tester2.jpg" alt="Tester">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3460.7134379321055!2d73.45088217533684!3d29.84369227502528!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x393d7f0005536b79%3A0x238d296be99b1f10!2sPublic%20laboratory%20Kant!5e0!3m2!1sen!2sin!4v1774455226415!5m2!1sen!2sin"
+                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- contact section  -->
+    <section class="cta">
+        <h2>Book Your Test Today</h2>
+        <a href="/contact.html" class="btn">Book Appointment</a>
+    </section>
+
+    <div id="callback-popup" class="popup-overlay" style="display: none;">
+        <div class="popup-content">
+            <span class="close-btn" id="close-popup">&times;</span>
+            <h2>Need help in booking a lab test?</h2>
+            <form>
+                <input type="text" placeholder="Full Name" required>
+                <input type="tel" placeholder="Mobile Number" required>
+                <select required>
+                    <option value="">Select a city</option>
+                    <option>New York</option>
+                    <option>Los Angeles</option>
+                    <option>Chicago</option>
+                </select>
+                <label>
+                    <input type="checkbox" required> I authorize the processing of my data.
+                </label>
+                <button type="submit">Get a Call Back</button>
+            </form>
+        </div>
+    </div>
+    <footer>
+        <p>&copy; 2024 Public Laboratory. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>

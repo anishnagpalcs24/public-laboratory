@@ -1,0 +1,60 @@
+.about-header {
+    text-align: center;
+    padding: 40px;
+    background: #f5f7fa;
+}
+
+.about-header h1 {
+    font-size: 36px;
+}
+
+.about-header p {
+    color: #666;
+}
+
+.about-intro, .experience, .services-about, .why-us, .vision {
+    width: 80%;
+    margin: 40px auto;
+}
+
+.experience {
+    display: flex;
+    gap: 20px;
+}
+
+.exp-box {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.services-grid div {
+    background: #eef5ff;
+    padding: 12px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.why-us ul {
+    list-style: none;
+    padding: 0;
+}
+
+.why-us li {
+    margin: 10px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #222;
+    color: white;
+}
